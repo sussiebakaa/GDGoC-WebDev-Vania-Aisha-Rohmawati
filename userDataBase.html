@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="userDataStyle.css" />
+    <title>GDGoC ITS – Admin</title>
+    <link rel="icon" type="image/png" href="assets/google_icons.png" />
+  </head>
+  <body>
+  <table class="custom-table">
+  <caption>User Database Register</caption>
+  <tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Password</th>
+  </tr>
+  <tbody id="table-body">
+  </tbody>
+</table>
+
+<script>
+  const tbody = document.getElementById("table-body");
+  const participants = JSON.parse(localStorage.getItem("participants")) || [];
+
+  for (const p of participants) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td>${p.name}</td>
+      <td>${p.email}</td>
+      <td>${p.password}</td>
+    `;
+    tbody.appendChild(tr);
+  }
+</script>
+  </body>
+</html>

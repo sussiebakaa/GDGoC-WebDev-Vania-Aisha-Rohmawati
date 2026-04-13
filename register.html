@@ -13,25 +13,23 @@
     <div class="card">
       <div class="left">
         <img src="assets/google_icons_1.png" alt="logo" class="logo" />
-        <h1>Hello Studey ah ah ahhh!</h1>
+        <h1>Hello Studey Fella!</h1>
         <p>Register and be part of a community that <br>builds, learns, and grows together</p>
 
-        <div class="input-group">
+        <div id="registration-form" class="input-group">
           <label>Name</label>
-          <input type="text" placeholder="sussi baaaka" />
+          <input type="text" id="name" placeholder="Enter your name" />
         </div>
 
-        <div class="input-group">
+        <div id="registration-form" class="input-group">
           <label>Email</label>
-          <input type="email" placeholder="your@mail.com" />
+          <input type="email" id="email" placeholder="Enter your email" />
         </div>
 
-         <div class="input-group">
+         <div id="registration-form" class="input-group">
           <label>Password</label>
-          <input type="password" placeholder="••••••••" />
+          <input type="password" id="password" placeholder="Enter your password" />
         </div>
-
-
         <div class="row">
           <label class="remember">
             <input type="checkbox" /> Remember me
@@ -39,7 +37,9 @@
           <a href="admin.html">Login as Admin</a>
         </div>
 
-        <button class="btn-login">REGISTER</button>
+        <button class="btn-login" id="btn-register">REGISTER</button>
+        
+        <script src="script.js"></script>
       </div>
 
       <div class="right">
