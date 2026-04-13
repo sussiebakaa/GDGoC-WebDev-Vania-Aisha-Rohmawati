@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GDGoC ITS – Admin</title>
+    <link rel="icon" type="image/png" href="assets/google_icons.png" />
+    <link rel="stylesheet" href="adminStyle.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="left">
+        <img src="assets/google_icons_1.png" alt="logo" class="logo" />
+        <h1>Hello, Etmin Sangar!</h1>
+        <p>Login to check user's database</p>
+        
+        <div class="input-group">
+          <label>Username</label>
+          <input type="username" placeholder="admin" id="username" />
+        </div>
+
+         <div class="input-group">
+          <label>Password</label>
+          <input type="password" placeholder="••••••••" id="password" />
+        </div>
+
+        <div class="row">
+          <label class="remember">
+            <input type="checkbox" /> Remember me
+          </label>
+          <a href="register.html">Login as User</a>
+        </div>
+
+        <button class="btn-login" onclick="handleLogin()">LOGIN</button>
+        <p id="error-msg" style="color:red; display:none;">Username atau password salah!</p>
+
+        <script>
+        function handleLogin() {
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+            
+            if (username === "admin" && password === "admin") {
+                window.location.href = "userDataBase.html";
+            } else {
+                document.getElementById("error-msg").style.display = "block";
+            }
+        }
+        </script>
+      </div>
+
+      <div class="right">
+        <div class="right-overlay">
+          <div class="brand">
+            <svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="1.5">
+              <polygon points="16,2 30,10 30,22 16,30 2,22 2,10"/>
+              <polygon points="16,8 24,13 24,19 16,24 8,19 8,13"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>

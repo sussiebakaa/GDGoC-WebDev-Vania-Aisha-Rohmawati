@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+
+/* * {
+  margin: auto;
+  padding: auto;
+  box-sizing: border-box;
+} */
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Inter", sans-serif;
+}
+
+caption {
+  margin-bottom: 10px;
+  font-weight:800;
+}
+.custom-table th,
+.custom-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+.custom-table th {
+  background-color: #339af0;
+  color: white;
+}
+.custom-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.custom-table tr:hover {
+  background-color: #ddd;
+}
